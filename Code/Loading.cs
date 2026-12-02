@@ -7,7 +7,6 @@ using DistrictStylesPlus.Code.GUI.DistrictStylePicker;
 using DistrictStylesPlus.Code.Managers;
 using DistrictStylesPlus.Code.Patches;
 using DistrictStylesPlus.Code.Utils;
-using Epic.OnlineServices.Presence;
 using HarmonyLib;
 using ICities;
 
